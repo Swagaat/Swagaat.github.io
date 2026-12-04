@@ -110,7 +110,7 @@
         </div>
 
         <figure class="eval-card reveal" aria-labelledby="eval-title" style="margin:0">
-          <div class="eval-card-bar" aria-hidden="true"><span class="window-dots"><i></i><i></i><i></i></span><span>restropilot / ml / evaluation</span></div>
+          <div class="eval-card-bar" aria-hidden="true"><span class="window-dots"><i></i><i></i><i></i></span><span>jutti-ai / ml / evaluation</span></div>
           <div class="eval-card-body">
             <div class="eval-title"><h2 id="eval-title">Item-quantity forecast</h2><span class="tag-mono">test split</span></div>
             <p class="eval-sub">Mean absolute error per scored item-day. Lower is better.</p>
@@ -140,7 +140,7 @@
           <p class="kicker">About</p>
           <h2 id="about-title">Data first, then models, then software people can rely on.</h2>
           <p>I grew up in Nepal and came to the Bay Area to study computer science. Along the way I found that the part of ML I enjoy most is the unglamorous part: <strong>working out what the data actually says</strong> before trusting any number a model produces.</p>
-          <p>On my team capstone, <strong>RestroPilot</strong>, I own the machine-learning work. That means reconciling raw order exports, designing features that only use past information, comparing every model against a simple baseline, and packaging the result so the application can load it safely.</p>
+          <p>On my team capstone, <strong>Jutti AI</strong>, I own the machine-learning work. That means reconciling raw order exports, designing features that only use past information, comparing every model against a simple baseline, and packaging the result so the application can load it safely.</p>
           <p>I'm looking for entry-level <strong>Software Engineer, AI Engineer, or ML Engineer</strong> roles. I'm also interested in forward-deployed and full-stack work involving AI.</p>
           <dl class="facts">
             <div><dt>Based in</dt><dd>Fremont, California</dd></div>
@@ -211,12 +211,12 @@
           <p class="lede">Each project is labeled with its status and, for team work, the part I own.</p>
         </div>
 
-        <!-- Featured: RestroPilot -->
-        <article class="project-feature reveal" aria-labelledby="p-restropilot">
+        <!-- Featured: Jutti AI -->
+        <article class="project-feature reveal" aria-labelledby="p-jutti-ai">
           <div class="project-feature-body">
             <div class="project-meta-line"><span class="badge badge-accent">Featured</span><span class="badge">Team capstone</span><span class="badge">My role: ML development</span></div>
-            <h3 id="p-restropilot">RestroPilot: item-demand forecasting</h3>
-            <p class="project-desc">RestroPilot is a team capstone for restaurant operations. I own the machine-learning part: a Random Forest that forecasts each menu item's daily recorded quantity from historical takeaway orders.</p>
+            <h3 id="p-jutti-ai">Jutti AI: item-demand forecasting</h3>
+            <p class="project-desc">Jutti AI is a team capstone for restaurant operations. I own the machine-learning part: a Random Forest that forecasts each menu item's daily recorded quantity from historical takeaway orders.</p>
             <ul class="feature-list">
               <li>Cleaned and reconciled 194,001 order lines and 550 catalogue items from two restaurants, keeping source provenance and flagging ambiguous duplicates rather than dropping them.</li>
               <li>Engineered 1/7/14/28-day lag and 7/28-day rolling-mean features using only past data. Training, validation, and test periods are split chronologically.</li>
@@ -241,6 +241,34 @@
         </article>
 
         <div class="project-grid">
+          <article class="project-card reveal" aria-labelledby="p-docsqa">
+            <div class="project-media" aria-hidden="true">
+              <div class="media-tile">
+                <div class="notebook">
+                  <div class="notebook-head"><span class="window-dots"><i></i><i></i><i></i></span>docsqa / ingest</div>
+                  <div class="notebook-cell"><span class="n">[1]</span><span class="line mid"></span></div>
+                  <div class="notebook-cell"><span class="n">[2]</span><span class="line short"></span></div>
+                  <div class="notebook-cell"><span class="n">[3]</span><span class="line mid"></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-meta-line"><span class="badge">Personal</span><span class="badge">In progress</span></div>
+              <h3 id="p-docsqa">DocsQA: cited-answer RAG assistant</h3>
+              <p class="project-desc">A retrieval-augmented assistant that answers questions about the scikit-learn and pandas User Guides and cites the documentation section each answer came from.</p>
+              <ul class="feature-list">
+                <li>Parser that splits the .rst docs into sections, each with a citation URL</li>
+                <li>Chunker with paragraph overlap that keeps code examples whole</li>
+                <li>Tested with pytest and linted with ruff; retrieval and the LLM answer step are next</li>
+              </ul>
+              <ul class="chips chips-sm" aria-label="Technologies"><li>Python</li><li>RAG</li><li>pytest</li></ul>
+              <div class="project-links">
+                <a class="link-arrow" href="https://github.com/Swagaat/Docsqa" target="_blank" rel="noopener">Source<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <span class="muted">Ingestion stage built; roadmap in the README.</span>
+              </div>
+            </div>
+          </article>
+
           <article class="project-card reveal" aria-labelledby="p-env">
             <div class="project-media" aria-hidden="true">
               <div class="media-tile">
@@ -343,7 +371,7 @@
               </li> -->
               <li class="timeline-item">
                 <p class="timeline-when">2026</p>
-                <h4>ML developer, RestroPilot capstone</h4>
+                <h4>ML developer, Jutti AI capstone</h4>
                 <p class="timeline-org">Team project · San Francisco Bay University</p>
                 <ul>
                   <li>Responsible for the ML component: data cleaning, feature engineering, chronological evaluation, and model packaging.</li>
