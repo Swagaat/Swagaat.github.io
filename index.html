@@ -214,7 +214,7 @@
         <!-- Featured: Jutti AI -->
         <article class="project-feature reveal" aria-labelledby="p-jutti-ai">
           <div class="project-feature-body">
-            <div class="project-meta-line"><span class="badge badge-accent">Featured</span><span class="badge">Team capstone</span><span class="badge">My role: ML development</span></div>
+            <div class="project-meta-line"><span class="badge badge-accent">Featured</span><span class="badge">Team capstone</span><span class="badge">My role: ML development</span><span class="badge">Expo demo · Dec 5, 2026</span></div>
             <h3 id="p-jutti-ai">Jutti AI: item-demand forecasting</h3>
             <p class="project-desc">Jutti AI is a team capstone for restaurant operations. I own the machine-learning part: a Random Forest that forecasts each menu item's daily recorded quantity from historical takeaway orders.</p>
             <ul class="feature-list">
@@ -222,11 +222,13 @@
               <li>Engineered 1/7/14/28-day lag and 7/28-day rolling-mean features using only past data. Training, validation, and test periods are split chronologically.</li>
               <li>Cut test MAE from 5.569 to 4.172 units per scored item-day (about 25%) against a same-item previous-week baseline. Results are reported per item, with coverage of excluded days.</li>
               <li>Packages the model as a versioned artifact with SHA-256 verification. The service refuses to load a missing or modified model.</li>
+              <li>Extended it to a 7-day-ahead forecast for 39 menu items: test MAE 1.94 vs. 2.52 for a same-weekday-last-week baseline, about 23% lower.</li>
+              <li>For the expo demo, wrote merged code across the stack: a one-command demo database setup, demo-only FastAPI sales and stock routes, a React daily-sales chart and top-dishes table, and agent tools that turn the forecast into ingredient shortages.</li>
             </ul>
             <ul class="chips chips-sm" aria-label="Technologies">
-              <li>Python</li><li>pandas</li><li>NumPy</li><li>scikit-learn</li><li>joblib</li>
+              <li>Python</li><li>pandas</li><li>NumPy</li><li>scikit-learn</li><li>joblib</li><li>FastAPI</li><li>React</li>
             </ul>
-            <p class="scope-note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>Research model trained on 2017–2019 data. It predicts recorded quantities, not verified demand, and is not deployed to production. The team repository isn't public.</span></p>
+            <p class="scope-note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>Research model trained on 2017–2019 data. It predicts recorded quantities, not verified demand, and is not deployed to production. The expo demo replays a real takeaway's 2015–2019 history, labelled as demo data. <a href="https://github.com/sushanthum616/Jutti.ai">Team repository on GitHub</a>.</span></p>
           </div>
           <div class="pipeline-panel" aria-label="Forecasting workflow">
             <p class="pipeline-title">Workflow</p>
@@ -376,6 +378,7 @@
                 <ul>
                   <li>Responsible for the ML component: data cleaning, feature engineering, chronological evaluation, and model packaging.</li>
                   <li>Wrote the original reproducible forecasting prototype, including baseline comparisons and pytest-covered inference.</li>
+                  <li>Integrated the forecast into the expo demo (Forecasts and Shortages pages, agent tools) and set up and tested the expo machine.</li>
                 </ul>
               </li>
               <li class="timeline-item">
